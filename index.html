@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WebApp Midterm • Distributed Systems</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">WebApp Midterm</h1>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#deploy">Deploy</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h2>CI/CD on AWS — Simple Static App</h2>
+        <p>
+          This is a minimal HTML/CSS app to use with your GitHub → AWS pipeline.
+          Replace this content with your assignment details as you go.
+        </p>
+        <a class="btn" href="#deploy">See Deployment Notes</a>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h3>About</h3>
+      <p>
+        A lightweight, production-friendly static site: semantic HTML, responsive layout,
+        and zero external dependencies. Ideal for S3 Static Hosting, EC2 + Nginx, or Docker + Nginx.
+      </p>
+    </section>
+
+    <section id="features" class="section container">
+      <h3>Features</h3>
+      <div class="grid">
+        <article class="card">
+          <h4>Fast</h4>
+          <p>No JS required. Plain HTML/CSS builds instantly in CI.</p>
+        </article>
+        <article class="card">
+          <h4>Portable</h4>
+          <p>Works on S3, EC2, ECS, or any container platform.</p>
+        </article>
+        <article class="card">
+          <h4>Testable</h4>
+          <p>Add Lighthouse or HTML validators in CI for extra credit.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="deploy" class="section container">
+      <h3>Deployment Notes</h3>
+      <ol class="steps">
+        <li>Push this repo to GitHub (main branch).</li>
+        <li>Connect CodePipeline → Source: GitHub.</li>
+        <li>Build: CodeBuild (optional for static, or use to package artifacts).</li>
+        <li>Deploy: S3 static website or EC2 with Nginx.</li>
+      </ol>
+      <p class="note">
+        If you’re containerizing, copy these files into <code>/usr/share/nginx/html</code> in your Docker image.
+      </p>
+    </section>
+
+    <section id="contact" class="section container">
+      <h3>Contact</h3>
+      <p>
+        Team: <strong>Your Names Here</strong><br />
+        Course: Distributed Systems — Midterm S1 2024–2025
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© <span id="year"></span> WebApp Midterm. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script>
+    // Tiny enhancement: update footer year without any dependency
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
